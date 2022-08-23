@@ -1,3 +1,14 @@
+### Creating the Wall<br>
+The wall is made up of five SageWallComp objects organized within a blueprint made from the cpp object.<br>
+The SageWallComp objects are simple UStaticMesh that have an added health value and functions to get/set it.<br>
+
+```C++
+USageWallComp::USageWallComp() {
+	Health = 100;
+	wallMesh = CreateDefaultSubobject<UStaticMesh>(TEXT("WallMesh"));
+}
+```
+
 ![Alt Text](https://media.giphy.com/media/5iy28JQBIKtlAESbTJ/giphy.gif)
 ![Alt Text](https://media.giphy.com/media/qrsb6iHklCshnvYycj/giphy.gif)
 ![Alt Text](https://media.giphy.com/media/48dvctjGugbk2sMYJz/giphy.gif)
@@ -31,12 +42,7 @@ void ASageWall_Ability::UpdateTimelineComp(float Output)
 ```
 
 
-```C++
-USageWallComp::USageWallComp() {
-	Health = 100;
-	wallMesh = CreateDefaultSubobject<UStaticMesh>(TEXT("WallMesh"));
-}
-```
+
 
 ```C++
 void APlayerCharacter::UpdateWallPos()
