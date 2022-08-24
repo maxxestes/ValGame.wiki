@@ -44,6 +44,7 @@ void ASageWall_Ability::UpdateTimelineComp(float Output)
 }
 ```
 ![Alt Text](https://media.giphy.com/media/qrsb6iHklCshnvYycj/giphy.gif)
+![Alt Text](https://media.giphy.com/media/FJpoonWaqsKseQ0tJa/giphy.gif)
 
 
 ### Calculating wall placement while holding/using<br>
