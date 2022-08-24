@@ -44,7 +44,7 @@ void ASageWall_Ability::UpdateTimelineComp(float Output)
 }
 ```
 ![Alt Text](https://media.giphy.com/media/qrsb6iHklCshnvYycj/giphy.gif)
-![Alt Text](https://media.giphy.com/media/FJpoonWaqsKseQ0tJa/giphy.gif)
+![Alt Text](https://media.giphy.com/media/7iKyxBxU32ESwmyb8r/giphy-downsized.gif)
 
 
 ### Calculating wall placement while holding/using<br>
@@ -106,6 +106,7 @@ void APlayerCharacter::UpdateWallPos()
 ```
 
 ![Alt Text](https://media.giphy.com/media/5iy28JQBIKtlAESbTJ/giphy.gif)
+![Alt Text](https://media.giphy.com/media/wKSupgmw5KXo2zqUnq/giphy-downsized.gif)
 
 ### Destroying the Wall<br>
 
@@ -126,6 +127,7 @@ if (bHitWall) {
 
 
 ![Alt Text](https://media.giphy.com/media/48dvctjGugbk2sMYJz/giphy.gif)
+![Alt Text](https://media.giphy.com/media/FUozOCMMI9XXdU3WVZ/giphy-downsized.gif)
 
 
 
