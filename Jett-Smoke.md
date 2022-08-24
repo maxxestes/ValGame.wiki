@@ -84,6 +84,9 @@ void APlayerCharacter::UpdateSmokePos()
 	}
 }
 ```
+![Alt Text](https://media.giphy.com/media/50931RcqHDPBbOOBEE/giphy.gif)
+![Alt Text](https://media.giphy.com/media/knfDrxTGKP0evlbWYW/giphy-downsized.gif)
+
 To make the smoke continue on its path and have gravity affect it, I simply enable the physics and gravity for <br>
 the smoke once the player releases the smoke button.
 ```C++
@@ -92,3 +95,5 @@ the smoke once the player releases the smoke button.
 		this->_AbilityTwo->SmokeBall->SetEnableGravity(true);
 	}
 ```
+![Alt Text](https://media.giphy.com/media/0ke27XWN5FXqaJsoe3/giphy.gif)
+![Alt Text](https://media.giphy.com/media/VHGDb1B1lGLsOLhndU/giphy-downsized.gif)
