@@ -58,7 +58,10 @@ let go of the button, the smoke acts like a normal object under the effect of gr
 missile behavior, I took the lookAt vector of the player, found a point 30000 units in front of it, and used the <br>
 function VInterpTo() to interpolate the last stored point and the current stored point. This works well because <br>
 interpolate will give a point closer to the new point when the distance is greater, and less so when not, creating <br>
-the same lazy flying behavior of Jett's smoke.
+the same lazy flying behavior of Jett's smoke. I first thought that Jett's smoke followed a hit point based on a trace of <br>
+the lookAt vector. After testing it in-game it seems much more likely that it follows the end point of the lookAt <br>
+vector. This changes the behavior from inconsistent sharp turns based on the distance of the smoke to the hit point into a more <br>
+reliable pattern that doesn't change based on the environment.
 ```C++
 void APlayerCharacter::UpdateSmokePos()
 {
