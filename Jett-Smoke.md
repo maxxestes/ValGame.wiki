@@ -60,8 +60,8 @@ function VInterpTo() to interpolate the last stored point and the current stored
 interpolate will give a point closer to the new point when the distance is greater, and less so when not, creating <br>
 the same lazy flying behavior of Jett's smoke. I first thought that Jett's smoke followed a hit point based on a trace of <br>
 the lookAt vector. After testing it in-game it seems much more likely that it follows the end point of the lookAt <br>
-vector. This changes the behavior from inconsistent sharp turns based on the distance of the smoke to the hit point into a more <br>
-reliable pattern that doesn't change based on the environment.
+vector. This changes the behavior from inconsistent sharp turns based on the distance of the smoke to the hit point <br>
+into a more reliable pattern that doesn't change based on the environment.
 ```C++
 void APlayerCharacter::UpdateSmokePos()
 {
