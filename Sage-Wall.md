@@ -51,9 +51,9 @@ void ASageWall_Ability::UpdateTimelineComp(float Output)
 The hardest and most interesting part of this portion of the project is wall placement. <br>
 To stay true to how the wall works within VALORANT I need to make sure that there is a maximum placement <br>
 distance from the player. To achieve this I first make a trace from the lookAt vector of the player out. <br>
-If there is no hit, I set a point 800 units in front of the player. Also the same if the hit was more than 800 <br>
-units in a 2D distance. This hit location is taken and another trace is made with the point 3000 units below the <br>
-hit/made point. This trace is to find the point on the floor below the hit. (AActor::Findfloor() was attempted but I <br>
+If there is no hit, I set a point 800 units in front of the player and if the hit was more than 800 units<br>
+from the player in 2D distance. This hit location is taken and another trace is made with the point 3000 units below the <br>
+hit/made point. The trace is to find the point on the floor below the hit (AActor::Findfloor() was attempted but I <br>
 couldn't get it to work). If the point isn't found, the wall is placed under the player.
 
 ```C++
